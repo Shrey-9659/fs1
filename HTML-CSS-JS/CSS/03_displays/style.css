@@ -1,0 +1,97 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html, body{
+    height: 100%;
+    width: 100%;
+    font-size: 20px;
+}
+
+.box{
+    margin: 1rem;
+    height: 100px;
+    width: 100px;
+    background-color: rgba(112, 35, 219, 0.5);
+    border: 2px solid black;
+    color: white;
+    /* display: inline; */
+    /* display: inline-block; */
+    /* display: block; */
+}
+
+.hidden{
+    /* display: none; */
+    visibility: hidden;
+}
+
+.parent{
+    /* font-size: 32px; */
+    /* height: 50%;
+    width: 100%;
+    background-color: gray; */
+}
+.child{
+    /* font-size: 2rem; */
+
+    /* height: 50%;
+    width: 50%;
+    background-color: rebeccapurple; */
+}
+
+
+/* 2em - 2 * parent container  */
+/* 1.5rem - 1.5 * root element */
+
+
+.parent{
+    /* height: 50%;
+    width: 90%;
+    background-color: beige;
+    border: 2px solid black;
+    margin: 1rem; */
+    /* position: relative; */
+}
+/* .child{
+    height: 15%;
+    width: 15%;
+    background-color: gray;
+    border: 2px solid black;
+    margin: 1rem;
+    display: inline-block;
+    color: white;
+    font-size: 2rem;
+} */
+/* .child4{
+    position: absolute;
+    top: 20px;
+} */
+.child3{
+    /* position:  absolute; */
+    /* position: relative; */
+    /* top: 20px; */
+    /* top: 50%; */
+    /* right: 0px; */
+    /* top: 50%; */
+}
+.parent{
+    height: 95%;
+    width: 70%;
+    background-color: beige;
+    border: 5px solid black;
+    margin: 0.5rem;
+    display: flex;
+    /* flex-wrap: wrap-reverse; */
+    justify-content: space-around;
+}
+.child{
+    padding: 0.3rem;
+    height: 100px;
+    width: 100px;
+    background-color: black;
+    margin: 0.5rem;
+    color: white;
+    font-size: 1.3rem;
+}

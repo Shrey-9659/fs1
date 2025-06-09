@@ -1,0 +1,40 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box
+}
+html, body{
+    height: 100%;
+    width: 100%;
+}
+.header{
+    height: 50px;
+    background-color: black;
+    color: white;
+    text-align: center;
+    font-size: 25px;
+    font-weight: bolder;
+    padding-top: 10px;
+}
+.green{
+    height: 250px;
+    background-color: green;
+    padding-top: 45px;
+    padding-left: 20px;
+}
+.blue{
+    height: 250px;
+    background-color: blue;
+    padding-top: 45px;
+    padding-left: 20px;
+}
+.white{
+    height: 250px;
+    background-color: white;
+    padding-top: 45px;
+    padding-left: 20px;
+}
+.title{
+    text-decoration: underline;
+    font-size: 28px;
+}

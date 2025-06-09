@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <center>
+        <h1>Understanding Forms</h1>
+    </center>
+    <hr>
+    <form action="" method="get">
+        <div>
+            <label for="name">Full name : </label>
+            <input type="text" name="full_name" id="name">
+        </div>
+        <br>
+        <div>
+            <label for="year">DOB</label>
+            <input type="number" name="dateOfBirth" id="year">
+        </div>
+        <br>
+        <div>
+            <label for="tele">Phone number</label>
+            <input type="tel" name="number" id="tele">
+        </div>
+        <br>
+        <div>
+            <label for="email">Email</label>
+            <input type="email" name="email" id="email">
+        </div>
+        <br>
+        <div>
+            <label for="pass">Password</label>
+            <input type="password" name="pass" id="pass">
+        </div>
+        <br>
+        <div>
+            <label for="">Hobbies :</label>
+            <br>
+            <label for="cric">Cricket</label>
+            <input type="checkbox" name="cric" id="cric">
+            <label for="basket">Basket Ball</label>
+            <input type="checkbox" name="basket" id="basket">
+            <label for="volley">Volley Ball</label>
+            <input type="checkbox" name="volley" id="volley">
+        </div>
+        <div>
+            <label for="gender">Gender</label>
+            <label for="male">Male</label>
+            <input type="radio" name="gender" id="male">
+            <label for="female">Female</label>
+            <input type="radio" name="gender" id="female">
+        </div>
+        <br>
+        <div>
+            <label for="">Food items : </label>
+            <select name="fooditem" id="">
+                <optgroup label="Veg">
+                    <option value="panipuri">Pani Puri</option>
+                </optgroup>
+                <optgroup label="non veg">
+                    <option value="chicken_tikka">Chicken Tikka</option>
+                </optgroup>
+            </select>
+        </div>
+        <button type="submit">Submit</button>
+        <button type="reset">Reset</button>
+    </form>
+</body>
+</html>

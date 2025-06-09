@@ -1,0 +1,50 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html,body{
+    height: 100%;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.parent{
+    padding: 0.3rem;
+    margin: 0.5rem;
+    height: 95%;
+    width: 95%;
+    background-color: gray;
+    border: 5px solid black;
+    display: grid;
+    gap: 0.5rem;
+    grid-template-columns: 75fr 25fr;
+    grid-template-rows: 1fr 0.7fr 2fr 2fr 0.5fr;
+}
+.child{
+    color: white;
+    background-color: purple;
+    border: 1px solid black;
+    font-size: 2rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.header, .nav, .footer{
+    grid-column-start: 1;
+    grid-column-end: 3;
+    background-color: rgb(68, 64, 64);
+}
+.aside{
+    grid-column-start: 2;
+    grid-column-end: 3;
+    grid-row-start: 3;
+    grid-row-end: 5;
+}
+
+
+/* 1000px = 1fr + 3fr
+1000px = 4fr
+1fr = 250px
+3fr = 750px */

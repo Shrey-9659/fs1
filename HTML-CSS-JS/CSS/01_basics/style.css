@@ -1,0 +1,62 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    background-color: gray;
+    color: whitesmoke;
+    font-family: "Montserrat", sans-serif, 'Times New Roman', Times, serif;
+
+}
+html, body{
+    height: 100%;
+    width: 100%;
+}
+p{
+    /* text-align: left; */
+    /* text-align: right; */
+    /* text-align: center; */
+    /* text-align: start; */
+    /* text-align: end; */
+}
+.textdeco{
+    /* text-decoration:line-through; */
+    /* text-decoration:underline; */
+    /* text-decoration:overline; */
+    /* text-decoration: none; */
+}
+.texttrans{
+    /* text-transform: capitalize; */
+    /* text-transform: uppercase; */
+    /* text-transform: lowercase; */
+}
+.one{
+    font-weight: 100;
+    font-size: 50px;
+}
+.two{
+    font-weight: 300;
+}
+.three{
+    font-weight: 600;
+}
+.four{
+    font-weight: 900;
+    font-size: 8px;
+}
+.box{
+    background-color: white;
+    color: black;
+    height: 150px;
+    width: 150px;
+    /* border-color: black;
+    border-width: 2px;
+    border-style:solid; */
+    border: solid 2px  black;
+    /* border-radius: 500000%; */
+    /* margin-left: 10px;
+    margin-top: 2px;
+    margin-bottom: 20px;
+    margin-right: 5px; */
+    /* margin: 2px 5px 20px 10px;
+    padding: 10px; */
+}
